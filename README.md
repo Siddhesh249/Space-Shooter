@@ -1,11 +1,6 @@
 # Space Shooter
 
-A hand-coded arcade shooter made with Python and Pygame. Pilot your ship with the mouse, fire at incoming enemies, and see how long you can hold out.
-
-<p align="center">
-  <img src="screenshots/main-menu.png" width="48%" alt="Space Shooter main menu">
-  <img src="screenshots/gameplay.png" width="48%" alt="Space Shooter gameplay">
-</p>
+An arcade shooter made with Python and Pygame. Pilot your ship with the mouse, fire at incoming enemies, and see how long you can hold out.
 
 ## Requirements
 
@@ -60,22 +55,19 @@ The game loads its sprites, fonts, and sounds from the relative `assets/` folder
 
 There are no keyboard controls. Each enemy has 5 health, and you start with 15 health.
 
-## Troubleshooting
-
-- **`ModuleNotFoundError: No module named 'pygame'`** — Activate `.venv` and run `python -m pip install -r requirements.txt` again.
-- **`pygame.error: Couldn't open assets/...`** — You are not in the project root. Run `cd Space-Shooter` first, then `python src_code.py`.
-- **`python3 -m venv` fails on Debian/Ubuntu with a missing `ensurepip`** — Install the venv package first: `sudo apt install python3-venv`.
-- **`pygame-ce` will not install** — Check that you are using Python 3.11 or newer (`python --version`).
-
 ## Project layout
 
 ```text
 assets/           Sprites, background, fonts, sounds, icon, and cursor
-screenshots/      Images used in this README
 src_code.py       The complete game, intentionally kept in one file
 requirements.txt  Pinned Python dependency
+LICENSE           MIT License for the game code
 ```
 
 ## Credits
 
 Artwork, fonts, and sound effects come from **Space Shooter (Redux, plus fonts and sounds)** by Kenney (www.kenney.nl), released under CC0. See [`assets/license.txt`](assets/license.txt).
+
+## License
+
+The game code is released under the [MIT License](LICENSE). The artwork, fonts, and sound effects remain under their own CC0 terms described under [Credits](#credits).
